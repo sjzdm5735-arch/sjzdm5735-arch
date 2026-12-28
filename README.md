@@ -32,6 +32,7 @@
 | 仓库 | 定位与权属说明 | 状态 |
 |---|---|---|
 | [**cyz-skills**](https://github.com/sjzdm5735-arch/cyz-skills) | **开源 Agent Skills 精选收录与同步仓**：按 7 大电商与 AI 场景汇集社区优秀开源 Skill 与 MCP 工具（当前 **54 个**），**完整保留各原作者署名与许可证，并通过 GitHub Actions 每日自动追踪同步上游作者更新** | 🟢 公开持续同步 |
+| [**github-radar**](https://github.com/sjzdm5735-arch/github-radar) | **开源仓库每日监测雷达（独立工具仓）**：零依赖本机 GitHub 选品雷达（4 套行业预设、9 维打分、周报导出与 Agent `SKILL.md`），收录并每日自动同步自原作者 [`wangge-dev/github-radar`](https://github.com/wangge-dev/github-radar)（MIT） | 🟢 公开持续同步 |
 | **cyz-skills-vault** | **私有自研技能与脚本库**（仅本人登录可见）：承载团队自主沉淀的业务找钱模型、视觉工厂标准、内部运营 SOP 与专有自动化脚本 | 🔒 私有维护 |
 
 ---
